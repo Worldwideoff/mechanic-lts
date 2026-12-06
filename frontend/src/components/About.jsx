@@ -8,7 +8,7 @@ export default function About({ onScrollTo }) {
       <div className="about-grid">
         <div className="about-photo-wrap">
           <img
-            src="public/avatar.jpg"
+            src="/avatar.jpg"
             alt="Андрей Тураев — автомеханик"
             className="about-photo"
             onError={(e) => { e.target.style.display = 'none'; }}
