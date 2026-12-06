@@ -1,6 +1,10 @@
 name = "mechanic-lts"
 compatibility_date = "2024-12-06"
 
-# Указываем, откуда брать статические файлы для деплоя
+# Переменные, доступные во время сборки (Vite их встроит в код)
+[vars]
+VITE_API_URL = "https://mechanic-lts.onrender.com"
+
+# Указываем, откуда брать статические файлы
 [assets]
 directory = "./dist"
