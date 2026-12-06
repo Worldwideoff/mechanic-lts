@@ -1,3 +1,6 @@
 name = "mechanic-lts"
 compatibility_date = "2024-12-06"
-pages_build_output_dir = "./dist"
+
+# Указываем, откуда брать статические файлы для деплоя
+[assets]
+directory = "./dist"
